@@ -1,0 +1,26 @@
+.Image{
+    background-image: url('Geko.webp');
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding-top: 20px;
+    border-radius: 10px;
+    padding-bottom: 20px;
+}
+.Color{
+    background-color: aqua;
+    padding-top: 20px;
+    border-radius: 10px;
+    padding-bottom: 20px;
+}
+.Linear{
+background: linear-gradient(to right, red, orange, blue, green);
+padding-top: 20px;
+padding-bottom: 20px;
+border-radius: 10px;
+}
+.Radial{
+    background: radial-gradient(circle, green, orange, red, blue);
+    padding-top: 20px;
+    padding-bottom: 20px;
+    border-radius: 10px;
+}
